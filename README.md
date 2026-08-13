@@ -1,12 +1,12 @@
-# MarketPulse — Real-Time Financial Intelligence RAG Agent
+# MarketPulse -> Real-Time Financial Intelligence RAG Agent
 
 An agentic RAG system that answers natural-language questions about public companies
 by combining live stock prices, SEC filings, and news — grounded in real retrieved
 data, with source citations, not model guesswork.
 
-**Example**: *"What are Tesla's main risk factors?"* → a cited, filing-grounded answer.
-*"How has NVDA's price moved recently?"* → real computed price stats, no filings needed.
-*"Has AAPL's price changed, and is there recent news explaining why?"* → both, combined.
+Example: "What are Tesla's main risk factors?" → a cited, filing-grounded answer.
+"How has NVDA's price moved recently?" → real computed price stats, no filings needed.
+"Has AAPL's price changed, and is there recent news explaining why?" → both, combined.
 
 ## The problem this solves
 
