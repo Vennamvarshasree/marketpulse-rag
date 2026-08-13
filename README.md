@@ -117,6 +117,11 @@ queries across three tickers:
 
 ## Scope and design decisions
 
+- **3 tickers (NVDA, TSLA, AAPL)**: scoped deliberately to keep the build fast and
+  testable within the project timeline. Adding a new ticker is a data-ingestion
+  change (add the symbol + its SEC CIK to the ingestion scripts, re-run the
+  pipeline) — not an architecture change, since retrieval, routing, and generation
+  are all ticker-agnostic.
 - **US equities only**: filings come from SEC EDGAR, which only covers US-listed
   companies. Price and news sources are not US-limited, so extending to other
   markets would mean adding a new filings adapter, not redesigning the retrieval
