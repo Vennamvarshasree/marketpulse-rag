@@ -57,22 +57,22 @@ Separately: Kafka streaming (simulated live ticks) -> Anomaly Detection (Isolati
 
 ```
 marketpulse/
-├── ingest_prices.py         # Day 1: yFinance price data
-├── ingest_filings.py        # Day 1: SEC EDGAR filing metadata
-├── ingest_news.py           # Day 1: NewsAPI articles
-├── extract_filing_text.py   # Day 2: download + clean filing HTML
-├── build_vector_store.py    # Day 2: chunk, embed, store in Chroma
-├── test_retrieval.py        # Day 2: retrieval sanity check
-├── generate_answer.py       # Day 3: RAG generation with citations
-├── agentic_router.py        # Day 4: query classification + routing
-├── kafka_setup.py           # Day 5: Kafka broker setup
-├── kafka_producer.py        # Day 5: simulated live price ticks
-├── kafka_consumer.py        # Day 5: real-time tick processing
-├── anomaly_detection.py     # Day 6: Isolation Forest anomaly detection
-├── dashboard.py             # Day 6: Streamlit UI
-├── evaluate.py              # Day 7: evaluation harness
-├── data/                     # Ingested price/filing/news data
-└── chroma_db/                # Vector store
+├── ingest_prices.py         # yFinance price data
+├── ingest_filings.py        # SEC EDGAR filing metadata
+├── ingest_news.py           # NewsAPI articles
+├── extract_filing_text.py   # download + clean filing HTML
+├── build_vector_store.py    # chunk, embed, store in Chroma
+├── test_retrieval.py        # retrieval sanity check
+├── generate_answer.py       # RAG generation with citations
+├── agentic_router.py        # query classification + routing
+├── kafka_setup.py           # Kafka broker setup
+├── kafka_producer.py        # simulated live price ticks
+├── kafka_consumer.py        # real-time tick processing
+├── anomaly_detection.py     # Isolation Forest anomaly detection
+├── dashboard.py             # Streamlit UI
+├── evaluate.py              # evaluation harness
+├── data/                    # Ingested price/filing/news data
+└── chroma_db/               # Vector store
 ```
 
 ## Setup
